@@ -1,322 +1,258 @@
-# Claw3D
+# Haengbokdong Omega · 행복동 Ω
 
-A 3D workspace for AI agents.
+Why remake an old social world at all?
 
-> Unofficial project: Claw3D is an independent community project and is not affiliated with, endorsed by, or maintained by the OpenClaw team. OpenClaw is a separate project, and this repository is not the official OpenClaw repository.
+Because some software disappears before we finish understanding what it was really good at. The old `행복동` was not memorable because it was technically advanced. It was memorable because a small character, a shared place, and repeated conversation were enough to make people feel they belonged somewhere.
 
-Claw3D turns AI automation into a visual workplace where agents collaborate, review code, run tests, train skills, and execute tasks inside a shared 3D environment.
+`Haengbokdong Omega` starts from that insight and asks a bigger question:
 
-Built and maintained by LukeTheDev. Follow on X: [@iamlukethedev](https://x.com/iamlukethedev).
+Can we evolve that warmth into a 3D living neighborhood where presence, growth, and human-AI co-evolution become visible?
 
-Think of it as:
+이 프로젝트는 단순한 복원이 아닙니다.  
+옛 `행복동`의 정서를 3D 공간 위에서 다시 살아 움직이게 만들고, 그 위에 **제4의 길**의 질문을 얹는 실험입니다.
 
-An office for your AI team.
+> Author: **22B Labs · 제4의 길 (The 4th Path)**  
+> GitHub: [`sinmb79`](https://github.com/sinmb79)
 
-## What you can do with Claw3D
+Meta description: 3D social neighborhood prototype that evolves Haengbokdong into a living world on top of Claw3D.  
+Labels/Tags: `haengbokdong`, `claw3d`, `3d-community`, `character-growth`, `22b-labs`, `the-4th-path`
 
-• Watch your AI agents work in real time
-• Run standups with agents connected to GitHub and Jira
-• Review pull requests from inside the office
-• Monitor QA pipelines and logs
-• Train agents in the gym to develop new skills
-• Reset sessions and clean context with the janitor system
+## 🌌 What This Is · 이 프로젝트는 무엇인가
 
-Instead of managing automation through dashboards and logs…
+**KR**
 
-You walk through your AI workplace.
+`Haengbokdong Omega`는 `Claw3D`를 기반으로 만든 3D 생활형 커뮤니티 프로토타입입니다.  
+핵심은 전투가 아니라 **관계**, 대시보드가 아니라 **공간**, 기능 나열이 아니라 **머무름의 감각**입니다.
 
-[Vision](VISION.md) · [Architecture](ARCHITECTURE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+지금 이 저장소에는 두 층이 함께 있습니다.
 
-## What Claw3D Is
+- 기반 엔진: `Claw3D`의 3D 공간, 에이전트, 인터랙션 구조
+- 새로운 방향: 행복동을 현대적으로 계승한 3D 마을 `행복동 Ω`
 
-Claw3D is the visualization and interaction layer.
+**EN**
 
-Today it can sit on top of:
+`Haengbokdong Omega` is a 3D social-neighborhood prototype built on top of `Claw3D`.  
+Its center is not combat but **relationship**, not dashboards but **space**, not feature count but the **feeling of staying somewhere**.
 
-- OpenClaw through the existing gateway flow
-- Hermes through the bundled WebSocket adapter
-- a direct HTTP `custom` runtime provider for orchestrator-backed stacks
-- a built-in demo gateway for office exploration without a real agent framework
+This repository currently contains two layers:
 
-In practical terms, this app gives you:
+- the foundation: Claw3D’s 3D scene, agent, and interaction system
+- the new direction: `Haengbokdong Omega`, a modern successor to the emotional logic of old Haengbokdong
 
-- a live `/office` retro-office environment where agents appear as workers moving through a shared 3D world
-- an `/office/builder` surface for editing and publishing office layouts
-- a gateway-first architecture that keeps runtime state in the connected backend while Studio stores local UI preferences
-- a backend-neutral runtime seam inside Studio so additional providers can be integrated without rewriting the whole UI
+## ✨ Why It Exists · 왜 존재해야 하는가
 
-This repository does not build the upstream runtimes themselves. It is the frontend, Studio, and adapter/proxy layer that connects to a runtime speaking the Claw3D gateway protocol.
+**KR**
 
-## Why It Exists
+옛 그래픽 채팅 서비스들은 흔히 “추억”으로만 소비됩니다.  
+하지만 그 안에는 오늘 다시 꺼내볼 가치가 있는 구조가 있었습니다.
 
-AI systems are becoming more capable, but their work is still usually hidden behind logs, terminal output, and dashboards.
+- 작은 캐릭터가 공간 안에 존재한다
+- 누군가를 반복해서 마주친다
+- 대화가 시스템보다 먼저 관계를 만든다
+- 성장의 이유가 경쟁이 아니라 애착이 된다
 
-Claw3D exists to make agent systems visible:
+이 프로젝트는 그 구조를 2D에 묶어두지 않고, 3D로 확장합니다.
 
-- inspect what agents are doing in real time
-- monitor runs, approvals, history, and activity from one place
-- interact with agents through chat and immersive UI surfaces
-- move toward a world where AI systems are understandable through space, motion, and presence
+- 거리감이 감정이 되고
+- 동선이 서사가 되고
+- 장소가 인터페이스가 되고
+- 공동체가 세계를 바꾸는 주체가 됩니다
 
-For the broader direction of the project, see [`VISION.md`](VISION.md).
+**EN**
 
-## What Exists Today
+Old graphic chat worlds are often remembered only as nostalgia.  
+But they contained a structure worth revisiting today:
 
-The current app already includes a substantial Claw3D surface:
+- a small character exists inside a place
+- people encounter each other repeatedly
+- conversation creates relationship before systems do
+- growth is driven by attachment, not just competition
 
-- Fleet management and agent chat with runtime updates streamed from the gateway.
-- Agent creation, settings, session controls, approvals, and gateway-backed configuration editing.
-- A 3D retro office with desks, rooms, navigation, animations, and event-driven activity cues.
-- Immersive operational spaces for standups, GitHub review flows, analytics, and system monitoring.
-- Local Studio persistence for gateway connection details, focused-agent preferences, desk assignments, office state, and related UI settings.
-- A custom same-origin WebSocket proxy so the browser talks to Studio, and Studio talks to the upstream OpenClaw Gateway.
+This project refuses to trap that structure in 2D.
 
-## Quick Start
+- distance becomes emotional
+- movement becomes narrative
+- place becomes interface
+- community becomes a force that reshapes the world
 
-Requirements:
+## 🧭 Current Experience · 현재 구현된 경험
 
-- Node.js 20+ recommended.
-- npm 10+ recommended.
-- One of:
-  - a working OpenClaw installation with a reachable Gateway URL and token
-  - Hermes with the bundled adapter
-  - the built-in demo gateway for local exploration
+**KR**
 
-Prerequisite:
+현재 가장 중요한 진입점은 아래입니다.
 
-- Claw3D does not install or build OpenClaw or Hermes for you.
-- Before starting Claw3D against a real backend, make sure your chosen runtime is already running and that you know the gateway URL and token Studio should use.
-- For a no-framework local office demo, run the bundled demo gateway instead.
-- If you need a full cross-machine setup guide (OpenClaw + Tailscale + Claw3D), follow [`TUTORIAL.md`](TUTORIAL.md).
+- `/haengbokdong`: 행복동 Ω 전용 3D 프로토타입
+- `/office`: 원래 Claw3D 오피스 환경
+- `/office/builder`: 오피스 레이아웃 편집기
 
-Run from source:
+`/haengbokdong`에서는 다음이 들어 있습니다.
+
+- 3D 마을 중심 화면
+- 여섯 명의 주민 캐릭터
+- `archive / living / omega` 세 가지 진화 모드
+- 주민별 레벨, bond, 태그, 서사, 모드별 대사
+- 주민 선택 시 말풍선과 스포트라이트
+- “왜 3D여야 하는가”를 설명하는 우측/좌측 정보 패널
+
+**EN**
+
+These are the main entry points right now:
+
+- `/haengbokdong`: the dedicated Haengbokdong Omega 3D prototype
+- `/office`: the original Claw3D office environment
+- `/office/builder`: the office layout builder
+
+Inside `/haengbokdong`, you currently get:
+
+- a central 3D neighborhood scene
+- six resident characters
+- three evolution modes: `archive`, `living`, and `omega`
+- per-resident level, bond, tags, thesis, and mode-specific dialogue
+- speech bubble plus spotlight when a resident is selected
+- left/right panels explaining why this should become a 3D experience
+
+## 🏗️ Architecture Snapshot · 구조 한눈에 보기
+
+**KR**
+
+행복동 Ω 관련 핵심 파일은 아래에 모여 있습니다.
+
+- `src/app/haengbokdong/page.tsx`
+  프로젝트 전용 라우트 진입점
+- `src/features/haengbokdong/HaengbokdongScreen.tsx`
+  한영 병행 설명 UI와 월드 레이아웃
+- `src/features/haengbokdong/HaengbokdongWorld3D.tsx`
+  3D 마을, 주민 이동, 선택 연출
+- `src/features/haengbokdong/data.ts`
+  주민 데이터, 모드 정의, 성장 서사
+- `docs/haengbokdong-remake.md`
+  왜 이런 방향으로 만들었는지에 대한 설계 메모
+
+기반 자산은 기존 Claw3D의 것을 재사용합니다.
+
+- 3D agent renderer: `src/features/retro-office/objects/agents.tsx`
+- spotlight effect: `src/features/retro-office/systems/sceneRuntime.tsx`
+
+**EN**
+
+The main Haengbokdong Omega files live here:
+
+- `src/app/haengbokdong/page.tsx`
+  dedicated project route
+- `src/features/haengbokdong/HaengbokdongScreen.tsx`
+  bilingual explanatory UI and page layout
+- `src/features/haengbokdong/HaengbokdongWorld3D.tsx`
+  3D neighborhood, resident movement, and selection effects
+- `src/features/haengbokdong/data.ts`
+  residents, modes, growth framing, and narrative data
+- `docs/haengbokdong-remake.md`
+  design note explaining the philosophical direction
+
+The prototype reuses important parts of Claw3D:
+
+- 3D agent renderer: `src/features/retro-office/objects/agents.tsx`
+- spotlight effect: `src/features/retro-office/systems/sceneRuntime.tsx`
+
+## 🚀 Quick Start · 빠르게 실행하기
+
+먼저 말보다 실행이 낫습니다.  
+Start it locally and walk the world.
 
 ```bash
-git clone <your-public-repo-url> claw3d
-cd claw3d
+git clone https://github.com/sinmb79/Haengbokdong-Claw3D.git
+cd Haengbokdong-Claw3D
 npm install
-cp .env.example .env
 npm run dev
 ```
 
-Then open `http://localhost:3000` and configure the gateway URL and token in Studio.
-Studio now also persists the selected backend mode (`OpenClaw`, `Hermes`, `Demo`, or `Custom`) and
-shows the active backend reported by the connected gateway.
-
-### Custom runtime mode
-
-If you are integrating an orchestrator-backed runtime through the `custom`
-provider seam, start your runtime first, then start Claw3D:
-
-```bash
-npm run dev
-```
-
-Then open `http://localhost:3000`, choose `Custom backend`, and point the
-upstream URL at your runtime boundary, for example:
+브라우저에서 엽니다.
 
 ```text
-http://127.0.0.1:7770
+http://localhost:3000/haengbokdong
 ```
 
-Current `custom` runtime expectations:
-
-- `GET /health`
-- `GET /state`
-- `GET /registry`
-- `POST /v1/chat/completions`
-
-The browser does not call that runtime directly. Claw3D proxies the
-`custom` provider through its own same-origin route at
-`/api/runtime/custom`, which avoids browser-side CORS problems and keeps
-the provider transport separate from the OpenClaw/Hermes gateway path.
-
-### Demo mode
-
-If you only want to see the office and agent interactions without installing OpenClaw or Hermes:
-
-```bash
-npm run demo-gateway
-npm run dev
-```
-
-Then connect Studio to:
+If you want the original Claw3D surface too:
 
 ```text
-ws://localhost:18789
+http://localhost:3000/office
 ```
 
-This starts a mock local gateway with demo agents, streaming chat, session previews, and office presence.
-In the connect screen, choose `Demo backend`, then connect.
+## 🧪 Validation · 검증 상태
 
-### Hermes adapter
+**KR**
 
-If you want to use Hermes instead of OpenClaw:
+현재 이 저장소에서 확인한 상태는 다음과 같습니다.
 
-```bash
-npm run hermes-adapter
-npm run dev
-```
+- `npm run typecheck`: 통과
+- `npm run build`: 실패
 
-See [`docs/hermes-gateway.md`](docs/hermes-gateway.md) for setup details and current scope.
+하지만 이 빌드 실패는 행복동 Ω 화면 때문이 아니라, 기존 프로젝트의 외부 의존성 문제 때문입니다.
 
-For a local gateway on the same machine, the usual upstream URL is:
+- Google Fonts TLS fetch issue in `src/app/layout.tsx`
+- unresolved `openclaw` package usage in `src/lib/openclaw/voiceTranscription.ts`
 
-```text
-ws://localhost:18789
-```
+즉, 새로 만든 행복동 3D 프로토타입은 타입 레벨에서는 정상 연결되어 있습니다.
 
-In the connect screen, choose `Hermes backend`, then connect.
+**EN**
 
-## How It Connects
+Current verification status:
 
-Claw3D uses two separate network hops:
+- `npm run typecheck`: passed
+- `npm run build`: failed
 
-1. Browser -> Studio over HTTP and a same-origin WebSocket at `/api/gateway/ws`.
-2. Studio -> OpenClaw Gateway over a second WebSocket opened by the Studio server.
+The production build failure is not caused by the new Haengbokdong Omega feature itself. It is currently blocked by pre-existing repository-wide issues:
 
-That means `ws://localhost:18789` always refers to the gateway reachable from the Studio host, not necessarily from the browser device.
+- Google Fonts TLS fetch issue in `src/app/layout.tsx`
+- unresolved `openclaw` package usage in `src/lib/openclaw/voiceTranscription.ts`
 
-This design keeps gateway settings persisted on the Studio host and lets Studio open the upstream connection server-side. The current UI still loads the configured upstream URL/token into browser memory at runtime, so treat the browser as part of the active trust boundary.
+In other words, the new Haengbokdong Omega work is type-safe in the current codebase, but the upstream repo still has build blockers to resolve.
 
-## Common Setups
+## 🛣️ Recommended Next Steps · 다음 단계 제안
 
-### Gateway local, Studio local
+**KR**
 
-1. Start Studio with `npm run dev`.
-2. Open `http://localhost:3000`.
-3. Use `ws://localhost:18789` plus your OpenClaw gateway token.
+다음 단계는 이 순서가 좋습니다.
 
-### Gateway remote, Studio local
+1. 원시적인 마을 프리미티브를 실제 아트 자산으로 교체
+2. 주민별 memory, routine, friendship 시스템 추가
+3. 플레이어 개입에 따라 마을 구조와 분위기가 변하는 이벤트 설계
+4. 대화와 성장 루프를 실제 runtime/provider와 연결
+5. 빌드 블로커를 정리해 배포 가능한 상태로 전환
 
-Use any gateway URL your machine can reach.
+**EN**
 
-Recommended with Tailscale:
+This is the strongest next sequence:
 
-1. On the gateway host, run `tailscale serve --yes --bg --https 443 http://127.0.0.1:18789`.
-2. In Studio, use `wss://<gateway-host>.ts.net`.
+1. Replace primitive village geometry with authored modular assets
+2. Add memory, routine, and friendship systems per resident
+3. Let player actions reshape district layout and atmosphere
+4. Connect dialogue and growth loops to a real runtime/provider
+5. Resolve the repo-wide build blockers and move toward deployment
 
-Alternative with SSH:
+## 📚 Related Docs · 함께 보면 좋은 문서
 
-1. Run `ssh -L 18789:127.0.0.1:18789 user@<gateway-host>`.
-2. In Studio, use `ws://localhost:18789`.
+- `docs/haengbokdong-remake.md`
+- `VISION.md`
+- `ARCHITECTURE.md`
+- `TUTORIAL.md`
+- `MULTI_AGENT_BETA.md`
 
-### Studio remote, Gateway remote
+## 🪞 Maker’s Note · 만드는 사람의 메모
 
-1. Run Studio on the remote host.
-2. Expose Studio on a private network or over Tailscale.
-3. Set `STUDIO_ACCESS_TOKEN` if Studio binds to a public host.
-4. Configure the gateway URL and token inside Studio.
+**KR**
 
-## Tech Stack
+좋은 리메이크는 과거를 모사하지 않습니다.  
+그 시절이 끝난 뒤에도 여전히 유효한 질문을 다시 현재형으로 번역합니다.
 
-- Next.js App Router, React, and TypeScript for the main web application.
-- A custom Node server for the Studio-side WebSocket proxy.
-- Three.js, React Three Fiber, and Drei for the 3D office experience.
-- Phaser for office/viewer-builder workflows and related interactive surfaces.
-- Vitest for unit tests and Playwright for end-to-end coverage.
+행복동 Ω는 “그때 그 감성”을 재현하려는 프로젝트가 아니라,  
+**지금 우리가 어떤 디지털 공동체를 다시 만들고 싶은가**를 묻는 프로젝트입니다.
 
-## Configuration
+**EN**
 
-Important runtime paths:
+A good remake does not imitate the past.  
+It translates the still-living question inside that past into the present tense.
 
-- OpenClaw config: `~/.openclaw/openclaw.json`
-- Studio settings: `~/.openclaw/claw3d/settings.json`
+Haengbokdong Omega is not trying to replay a memory.  
+It is trying to ask what kind of digital neighborhood we still want to build today.
 
-Common environment variables:
-
-- `HOST` and `PORT` control the Studio server bind address and port.
-- `STUDIO_ACCESS_TOKEN` protects Studio when binding to a public host.
-- `NEXT_PUBLIC_GATEWAY_URL` provides the default upstream gateway URL when Studio settings are empty. **Note:** this is a build-time variable — changes require `npm run build` to take effect.
-- `CLAW3D_GATEWAY_URL` and `CLAW3D_GATEWAY_TOKEN` provide a runtime alternative to `NEXT_PUBLIC_GATEWAY_URL` that takes effect on server restart without a rebuild. These are also used as a fallback when `openclaw.json` is not present.
-- `OPENCLAW_STATE_DIR` and `OPENCLAW_CONFIG_PATH` override the default OpenClaw paths.
-- `OPENCLAW_GATEWAY_SSH_TARGET`, `OPENCLAW_GATEWAY_SSH_USER`, `OPENCLAW_GATEWAY_SSH_PORT`, and `OPENCLAW_GATEWAY_SSH_STRICT_HOST_KEY_CHECKING` support advanced gateway-host operations over SSH when needed.
-- `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID`, and `ELEVENLABS_MODEL_ID` enable voice reply integration.
-
-See [`.env.example`](.env.example) for the full local development template.
-
-## Scripts
-
-- `npm run dev` starts the Studio dev server.
-- `npm run hermes-adapter` starts the Hermes WebSocket adapter.
-- `npm run demo-gateway` starts the built-in mock gateway for demo mode.
-- `npm run build` builds the production Next.js app.
-- `npm run start` starts the production server.
-- `npm run lint` runs ESLint.
-- `npm run typecheck` runs TypeScript without emitting output.
-- `npm run test` runs unit tests with Vitest.
-- `npm run e2e` runs Playwright tests.
-- `npm run studio:setup` prepares common local Studio prerequisites.
-- `npm run smoke:dev-server` runs a basic dev-server smoke check.
-
-## Documentation
-
-- [`VISION.md`](VISION.md): project direction and long-term guardrails.
-- [`ARCHITECTURE.md`](ARCHITECTURE.md): system boundaries, data flow, and major trade-offs.
-- [`TUTORIAL.md`](TUTORIAL.md): detailed step-by-step setup for OpenClaw + Tailscale + Claw3D.
-- [`MULTI_AGENT_BETA.md`](MULTI_AGENT_BETA.md): remote office beta setup, connection modes, and limitations.
-- [`CODE_DOCUMENTATION.md`](CODE_DOCUMENTATION.md): practical code map, extension points, and contributor onboarding order.
-- [`CONTRIBUTING.md`](CONTRIBUTING.md): local workflow, testing, and PR expectations.
-- [`SUPPORT.md`](SUPPORT.md): where to ask for help and how to route reports.
-- [`ROADMAP.md`](ROADMAP.md): near-term priorities and contributor-friendly work areas.
-- [`docs/pi-chat-streaming.md`](docs/pi-chat-streaming.md): gateway runtime streaming and transcript rendering.
-- [`docs/permissions-sandboxing.md`](docs/permissions-sandboxing.md): Studio permissions and OpenClaw behavior.
-- [`docs/hermes-gateway.md`](docs/hermes-gateway.md): Hermes adapter setup, capabilities, and current limitations.
-
-## Current Limitations
-
-- The immersive retro office (`/office`) and the Phaser builder (`/office/builder`) are related but still separate stacks.
-- The app keeps gateway secrets out of browser persistent storage, but the current connection flow still loads the upstream URL/token into browser memory at runtime.
-- Local Spotify auth for `SOUNDCLAW` currently stores an access token only. Refresh-token handling is not implemented yet, so local Spotify auth may need to be repeated after the token expires.
-
-## Troubleshooting
-
-If the UI loads but Connect fails, the problem is usually on the Studio -> Gateway side:
-
-- Confirm the upstream URL and token in Studio settings.
-- `EPROTO` or `wrong version number` usually means `wss://` was used against a non-TLS endpoint.
-- `INVALID_REQUEST` errors mentioning `minProtocol` or `maxProtocol` usually mean the gateway is too old for Claw3D protocol v3. Upgrade OpenClaw, use the Hermes adapter, or run `npm run demo-gateway`.
-- `401 Studio access token required` usually means `STUDIO_ACCESS_TOKEN` is enabled and the request is missing the expected `studio_access` cookie.
-- Helpful proxy error codes include `studio.gateway_url_missing`, `studio.gateway_token_missing`, `studio.upstream_error`, and `studio.upstream_closed`.
-
-Marketplace skill installs now use a gateway-native workspace flow and do not require enabling SSH on the user machine.
-
-### Spotify auth on localhost
-
-If you are testing the `SOUNDCLAW` jukebox locally and Spotify OAuth does not accept your `localhost` callback, use an `ngrok` callback bridge:
-
-1. Keep Claw3D running locally on `http://localhost:3000`.
-2. Start `ngrok` for the local Studio server, for example `ngrok http 3000`.
-3. In the jukebox setup UI, paste your public `ngrok` URL into the `ngrok Public URL` field.
-4. In the Spotify developer dashboard, register `https://<your-ngrok-host>/spotify/callback` as the redirect URI.
-5. Complete Spotify sign-in from the jukebox panel.
-
-How it works:
-
-- The main Claw3D app stays on `localhost`, so your normal local office state and agent state remain intact.
-- Spotify redirects to the `ngrok` callback URL.
-- The callback page passes the auth code back to the open local Claw3D window.
-
-Current local limitation:
-
-- Because only the Spotify access token is stored right now, you may need to repeat the `ngrok` auth flow when that token expires during local development.
-
-If you use other advanced gateway-host operations over SSH:
-
-- macOS: enable `System Settings` -> `General` -> `Sharing` -> `Remote Login`, and make sure the target user is allowed.
-- Windows: enable the `OpenSSH Server` optional feature, start the `sshd` service, and allow it through the firewall.
-- Linux: make sure `sshd` is installed, running, and reachable from the Studio machine.
-
-For first-time SSH connections, Claw3D uses `StrictHostKeyChecking=accept-new` by default so a new host key can be trusted automatically. If you need stricter behavior, set `OPENCLAW_GATEWAY_SSH_STRICT_HOST_KEY_CHECKING=yes`, or set it to `no` only if you explicitly want to skip host key checks.
-
-## Contributing
-
-Keep pull requests focused, run `npm run lint`, `npm run typecheck`, and `npm run test` before opening a PR, and update docs when behavior or architecture changes.
-
-## AI Editing Guardrails
-
-If you use Cursor or another AI-assisted workflow, review the committed project guardrails in [`.cursor/rules/claw3d-project-guardrails.mdc`](.cursor/rules/claw3d-project-guardrails.mdc).
-
-That rule file captures the shared editing expectations for this repository, including the Claw3D-vs-OpenClaw boundary, code placement conventions, office-stack distinctions, and documentation/test update expectations.
-
-Community expectations live in [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md). Security reporting instructions live in [`SECURITY.md`](SECURITY.md).
+Understanding should change the world.  
